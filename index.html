@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krishna Kanth M - Portfolio</title>
+    <!-- React Scripts -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="nav-container">
+            <h1 class="logo">Krishna Kanth M</h1>
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Krishna Kanth</span></h1>
+            <h2>Aspiring Data Analyst</h2>
+            <p>I transform complex data into actionable insights.</p>
+            <a href="My_KCT_Resume.pdf" download="Krishna_Kanth_Resume.pdf" class="btn">Download Resume</a>
+        </div>
+    </section>
+
+    <!-- React Component Placeholder -->
+    <div id="react-root"></div>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I am a technically proficient individual with a strong foundation in data analysis and development. With
+                a background encompassing both a B.Voc in Web Technology and an MCA, I possess a unique blend of
+                theoretical knowledge and practical skills.</p>
+        </div>
+    </section>
+
+    <!-- Skills Section (No Progress Bars) -->
+    <section id="skills" class="section gray-bg">
+        <div class="container">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Data Analysis</h3>
+                    <p>Excel, SQL, Power BI, Python</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Development</h3>
+                    <p>HTML, CSS, React, Node.js, Express</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Other Tools</h3>
+                    <p>Canva, Git</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Smart Home Automation</h3>
+                    <p>Designed and developed an economical IoT-based Smart Home Automation system using Arduino,
+                        enabling remote control of household appliances through a connected interface.
+                        The project focused on low-cost implementation while maintaining reliability and efficiency.
+                        Used Arduino microcontroller, sensors, and communication modules to automate electrical devices,
+                        demonstrating practical knowledge in IoT, embedded systems, and hardware-software integration.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section gray-bg">
+        <div class="container">
+            <h2>Education & Certifications</h2>
+            <ul>
+                <li><strong>MCA (Master of Computer Applications)</strong> - Kumaraguru College of Technology</li>
+                <li><strong>B.Voc in Information and Communication technology</strong> - National College</li>
+                <li><strong>NPTEL Certification</strong> in Google cloud computing</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact</h2>
+            <div class="contact-links">
+                <a href="https://www.linkedin.com/in/krishna-kanth-m-b48970384/" target="_blank">LinkedIn</a>
+                <a href="https://github.com/krishna-kanth-m" target="_blank">GitHub</a>
+                <p>Phone: +91 9080110139</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Let's Connect Section -->
+    <section id="connect" class="section gray-bg">
+        <div class="container">
+            <h2>Let's Connect</h2>
+            <form id="connectForm" class="connect-form" action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="service">Service</label>
+                    <input type="text" id="service" name="service" placeholder="Service Required (e.g., Data Analysis)"
+                        required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="btn"
+                    style="border: none; cursor: pointer; font-size: 1rem; width: 100%; max-width: 200px; margin-top: 1rem;">Send
+                    Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Message Display Section -->
+    <section id="message-display" class="section" style="display: none;">
+        <div class="container message-display-container">
+            <h2 id="feedback-message" class="success-text" style="color: #10b981; margin-bottom: 2rem;">Message Sent
+                Successfully!</h2>
+            <div class="sent-message-card">
+                <p><strong>Name:</strong> <span id="display-name"></span></p>
+                <p><strong>Email:</strong> <span id="display-email"></span></p>
+                <p><strong>Service:</strong> <span id="display-service"></span></p>
+                <p><strong>Message:</strong> <span id="display-text"></span></p>
+            </div>
+            <div class="message-actions">
+                <button id="btn-update" class="btn">Update</button>
+                <button id="btn-delete" class="btn btn-danger">Delete</button>
+                <button id="btn-new" class="btn btn-secondary">New Message</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Krishna Kanth M</p>
+    </footer>
+
+    <!-- A simple React component script -->
+    <script type="text/babel">
+        function GreetingComponent() {
+            return (
+                <div className="react-banner">
+                    <p></p>
+                </div>
+            );
+        }
+
+        const rootNode = document.getElementById('react-root');
+        const root = ReactDOM.createRoot(rootNode);
+        root.render(<GreetingComponent />);
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>

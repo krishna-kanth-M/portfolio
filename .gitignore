@@ -1,0 +1,6 @@
+node_modules/
+messages/
+.env
+package-lock.json
+*.log
+test_req.js
